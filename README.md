@@ -1,18 +1,29 @@
 <h1 align="center">Herenildo da Cruz (Nyo)</h1>
 
 <p align="center">
-  <strong>Python · Django · REST APIs · Web Development</strong>
+  <strong>Full-Stack Developer · SaaS Engineering · Python &amp; Django</strong>
 </p>
 
 <p align="center">
-  Building web applications, authentication systems and practical software solutions.
+  Developing SaaS products and technology solutions at Nyotech Tecnologia e Desenvolvimento.
 </p>
 
 ---
 
 ## About me
 
-My public GitHub projects focus on web development with Python and Django, including REST APIs, user authentication, data management and database integration.
+I develop software products at **Nyotech Tecnologia e Desenvolvimento**, combining full-stack development, business workflows and IT infrastructure. My work includes multi-tenant SaaS applications, REST APIs, authentication, data management and database integration.
+
+## Nyotech products
+
+These are the main commercial software products I develop at Nyotech.
+
+| Product | Description |
+| :--- | :--- |
+| **NoCaprichoPro** | Multi-tenant SaaS platform for beauty salons and barbershops, with appointment scheduling, point of sale, financial management, inventory and commissions. |
+| **Nyotech Portal** | IT service management platform for managing support tickets, service orders, customers and technical operations. |
+
+I develop these products with a focus on reliable software, security, scalability and practical business value. Their source code is not publicly linked here.
 
 ## Technology stack
 
