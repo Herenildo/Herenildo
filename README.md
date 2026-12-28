@@ -55,7 +55,13 @@ I develop these products with a focus on reliable software, security, scalabilit
 
 ## GitHub activity
 
-View my contribution history, recent activity and public repositories directly on [my GitHub profile](https://github.com/Herenildo).
+<p align="center">
+  <img src="./assets/github-activity.svg" alt="Public GitHub activity: indexed commits, authored, merged and reviewed pull requests, and five-year commit history" width="780" />
+</p>
+
+The dashboard is refreshed daily by [GitHub Actions](https://github.com/Herenildo/Herenildo/actions/workflows/profile-activity.yml). It uses public GitHub Search results, so commit counts refer to indexed default branches and may differ from the native contribution graph. Private repository activity is not included.
+
+View the complete native contribution history on [my GitHub profile](https://github.com/Herenildo).
 
 ---
 
