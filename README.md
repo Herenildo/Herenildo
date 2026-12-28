@@ -56,10 +56,10 @@ I develop these products with a focus on reliable software, security, scalabilit
 ## GitHub activity
 
 <p align="center">
-  <img src="./assets/github-activity.svg" alt="Public GitHub activity: indexed commits, authored, merged and reviewed pull requests, and five-year commit history" width="780" />
+  <img src="./assets/github-activity.svg" alt="GitHub contribution calendar: last 12 months, anonymous private contributions, active days, five-year history, and public search statistics" width="780" />
 </p>
 
-The dashboard is refreshed daily by [GitHub Actions](https://github.com/Herenildo/Herenildo/actions/workflows/profile-activity.yml). It uses public GitHub Search results, so commit counts refer to indexed default branches and may differ from the native contribution graph. Private repository activity is not included.
+The dashboard is refreshed daily by [GitHub Actions](https://github.com/Herenildo/Herenildo/actions/workflows/profile-activity.yml). Calendar statistics include the anonymous private contribution totals that GitHub makes visible with my enabled profile settings. They count contributions, not just commits, and do not reveal repository names or source code. The separate public search statistics cover indexed public commits and pull requests only.
 
 View the complete native contribution history on [my GitHub profile](https://github.com/Herenildo).
 
