@@ -31,7 +31,9 @@ jobs:
       - name: Verify SVG generator
         run: python3 scripts/generate_activity.py --self-test
 
-      - name: Fetch public activity and render SVG
+      - name: Fetch public profile activity and anonymous contribution totals
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: python3 scripts/generate_activity.py
 
       - name: Publish updated dashboard
